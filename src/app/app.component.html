@@ -1,0 +1,16 @@
+<div class="container">
+    <div class="row">
+        <div class="col-12 col-md-4">
+            <formulario (productCreated)="onProductCreated($event)"></formulario>
+        </div>
+        <div class="col-12 col-md-8">
+            <product-list [products]="arrProducts"></product-list>
+        </div>
+    </div>
+</div>
+
+<!-- 
+- ¿Cómo borro productos de la lista?
+- ¿Cómo puedo marcar los productos como COMPRADOS o NO?
+- ¿Cómo agrego imágenes dependiendo de la categoría?
+-->

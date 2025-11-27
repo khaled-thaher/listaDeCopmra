@@ -1,0 +1,6 @@
+<h2>Lista de productos</h2>
+<div class="product-list">
+    @for (prod of products; track $index) {
+    <product-card [product]="prod"></product-card>
+    }
+</div>

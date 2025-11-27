@@ -1,0 +1,24 @@
+<div class="formulario">
+    <div class="mb-3">
+        <label class="form-label">Nombre</label>
+        <input type="text" class="form-control" [(ngModel)]="newProduct.name">
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Precio</label>
+        <input type="text" class="form-control" [(ngModel)]="newProduct.price">
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Cantidad</label>
+        <input type="text" class="form-control" [(ngModel)]="newProduct.amount">
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Categoría</label>
+        <select class="form-select" [(ngModel)]="newProduct.category">
+            <option value="panaderia">Panadería</option>
+            <option value="carniceria">Carnicería</option>
+            <option value="pescaderia">Pescadería</option>
+            <option value="hogar">Hogar</option>
+        </select>
+    </div>
+    <button class="btn" (click)="onClick()">Enviar</button>
+</div>
